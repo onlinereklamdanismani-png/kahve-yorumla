@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import { Cormorant_Garamond, Inter } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -67,6 +68,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="tr" className={`${inter.variable} ${cormorant.variable}`}>
       <head>
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3433375433513449"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
         <JsonLd data={organizationLd()} />
         <JsonLd data={websiteLd()} />
         <GoogleAnalytics />

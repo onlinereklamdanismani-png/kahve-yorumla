@@ -1,6 +1,6 @@
 # AdSense Başvuru ve Yerleşim Checklist
 
-Bu liste, kahveyorumla.com için Google AdSense başvurusu öncesi ve sonrasında dikkat edilmesi gereken maddeleri toplar. **Bu sürümde site içinde gerçek AdSense kodu yoktur.** `AdSlot` bileşeni yalnızca politikaya uygun yerleşim için yer tutucu sağlar.
+Bu liste, kahveyorumla.com için Google AdSense başvurusu öncesi ve sonrasında dikkat edilmesi gereken maddeleri toplar. Otomatik reklam scripti site kök layout'unda, yayıncı kaydı ise `public/ads.txt` içinde tanımlıdır.
 
 ---
 
@@ -63,12 +63,12 @@ kutuları görünmez → temiz lansman görünümü).
 - [x] Mobil uyumlu (responsive Tailwind).
 - [x] Hızlı LCP (statik HTML + minimal JS).
 
-## 6. Onay sonrası AdSense entegrasyonu
+## 6. AdSense entegrasyonu
 
 Onay aldıktan sonra yapılacaklar:
 
 1. AdSense → "Ads.txt" yönergesini Cloudflare Pages için `public/ads.txt` olarak ekle.
-2. Otomatik reklam betiğini (`adsbygoogle.js`) `src/app/layout.tsx` içinde `<head>` veya `<Script>` ile ekle.
+2. Otomatik reklam betiği (`adsbygoogle.js`) `src/app/layout.tsx` içinde `<Script>` ile eklenmiştir.
 3. `src/components/AdSlot.tsx` içine `<ins class="adsbygoogle">` bloğunu yerleştir; `data-ad-slot`'ları AdSense panelinden al.
 4. Ad placement policy ihlali oluşmaması için bu listedeki kuralları korumaya devam et.
 5. Çerez politikası ve gizlilik politikası sayfalarına AdSense atfını ekle.
